@@ -1,8 +1,8 @@
 Welcome to the spring-batch-dashboard wiki!
 
-REST Services
+# REST Services
 
-# Job instances
+## Job instances
 * Get all job instances
 `GET /api/jobInstances HTTP/1.1`
 
