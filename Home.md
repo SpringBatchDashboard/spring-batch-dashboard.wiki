@@ -8,7 +8,7 @@ Welcome to the spring-batch-dashboard wiki!
 
 ## Job instances
 * Get all job instances
-`GET /api/jobInstances HTTP/1.1`
+`GET /api/jobInstances{?page,size,sort} HTTP/1.1`
 
 * Get a job instance by id
 `GET /api/jobInstances/{id} HTTP/1.1`
