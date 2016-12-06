@@ -12,3 +12,6 @@ Welcome to the spring-batch-dashboard wiki!
 
 * Get a job instance by id
 `GET /api/jobInstances/{id} HTTP/1.1`
+
+## Backbone client
+Run com.est.batch.dashboard.app.BackboneDashboardApplication and go to localhost:13080/#jobs
